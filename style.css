@@ -219,8 +219,8 @@ body{
         grid-template-columns: 1fr;
         gap:20px;
     }
-    .about,
-    .collection {
+    .second-section,
+    .theird-section {
         padding: 55px 7%;
     }
 }
